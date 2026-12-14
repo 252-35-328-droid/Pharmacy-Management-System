@@ -1,0 +1,5 @@
+MED-101|Napa Extend 665mg|Tablet|2.0|250|2027-11-30
+MED-102|Seclo 20mg|Capsule|6.0|180|2027-08-15
+MED-103|Monas 10mg|Tablet|16.0|90|2027-05-20
+MED-104|Azithrocin 500mg|Tablet|35.0|45|2026-12-25
+MED-105|Tuska Syrup 100ml|Syrup|85.0|8|2027-03-10
